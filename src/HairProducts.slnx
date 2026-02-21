@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HairProducts.Core/HairProducts.Core.csproj" />
+  <Project Path="HairProducts.Infra/HairProducts.Infra.csproj" />
+  <Project Path="HairProducts.Web/HairProducts.Web.csproj" />
+</Solution>
